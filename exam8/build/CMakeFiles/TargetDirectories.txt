@@ -1,0 +1,3 @@
+/home/dyf/桌面/exam8/build/CMakeFiles/green_ball_detect.dir
+/home/dyf/桌面/exam8/build/CMakeFiles/edit_cache.dir
+/home/dyf/桌面/exam8/build/CMakeFiles/rebuild_cache.dir
